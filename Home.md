@@ -1,6 +1,6 @@
 # node-red-contrib-map
 
-This is a [Node-RED] plugin that provides a new *mappings* category with the 
+This is a [Node-RED](http://nodered.org/) plugin that provides a new *mappings* category with the 
 following nodes:
 
 * *map*: Allows for mapping a configurable property from an input message to a
